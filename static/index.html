@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Background Remover</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Background Remover</h1>
+    <p class="tagline">Drop an image. Get a transparent PNG.</p>
+  </header>
+
+  <main>
+    <section id="dropzone" class="dropzone">
+      <input type="file" id="file" accept="image/*" hidden />
+      <div class="dropzone-inner">
+        <div class="dz-icon">+</div>
+        <p class="dz-title">Drop an image here</p>
+        <p class="dz-sub">or <button type="button" id="browse" class="link">browse files</button></p>
+      </div>
+    </section>
+
+    <div class="controls">
+      <label class="model-picker">
+        Model
+        <select id="model">
+          <option value="fast">Fast</option>
+          <option value="quality">High quality</option>
+        </select>
+      </label>
+    </div>
+
+    <section id="result" class="result hidden">
+      <div class="panel">
+        <div class="panel-label">Original</div>
+        <div class="panel-img"><img id="originalImg" alt="original" /></div>
+      </div>
+      <div class="panel">
+        <div class="panel-label">Result</div>
+        <div class="panel-img checker"><img id="resultImg" alt="result" /></div>
+        <div class="actions">
+          <a id="download" class="btn primary" download="cutout.png" href="#">Download PNG</a>
+          <button type="button" id="retry" class="btn primary">Try again</button>
+          <button type="button" id="clear" class="btn primary">Clear</button>
+        </div>
+      </div>
+    </section>
+
+    <div id="status" class="status"></div>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

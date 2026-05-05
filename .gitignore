@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# IDE / editors
+.vscode/
+.idea/
+.claude/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local model cache (rembg downloads ~180MB models on first run)
+.u2net/
+
+# Test data and outputs
+Plants/
+Plants_nobg/
+_smoketest.*
+*.tmp
